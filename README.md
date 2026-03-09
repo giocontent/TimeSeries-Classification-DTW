@@ -1,4 +1,4 @@
-# Time Series Classification - Plane Dataset
+# Time Series Classification 
 
 **Authors:** Ziddi, Giovanni Contento  
 **Course:** High Dimensional Time Series  
